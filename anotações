@@ -1,0 +1,81 @@
+# 🧭 Módulo 8: Gerenciamento e Governança na AWS
+
+## 🎯 Objetivo
+Este módulo tem como objetivo **aprofundar o conhecimento sobre os principais serviços de gerenciamento, monitoramento e governança da AWS**, permitindo o controle, auditoria e boas práticas na operação de ambientes em nuvem.  
+Através dos tópicos abordados, o participante desenvolve a capacidade de **monitorar recursos, registrar atividades, automatizar infraestrutura e aplicar políticas de segurança** com eficiência.
+
+---
+
+## 🧩 Conteúdos Estudados
+
+### 🔹 **AWS CloudWatch**
+Serviço de **monitoramento e observabilidade** que coleta métricas, logs e eventos dos recursos AWS.  
+Permite configurar **alertas (alarms)** e criar **dashboards** para acompanhar o desempenho e a saúde das aplicações em tempo real.
+
+---
+
+### 🔹 **AWS CloudTrail**
+Serviço responsável por **auditar e registrar as ações realizadas nas contas AWS**.  
+Com ele, é possível rastrear quem realizou determinada ação, em qual recurso e quando, promovendo **transparência e segurança operacional**.
+
+---
+
+### 🔹 **AWS CloudFormation**
+Ferramenta de **Infrastructure as Code (IaC)** que permite **criar, gerenciar e versionar infraestrutura AWS** de forma automatizada e reprodutível.  
+Os recursos são definidos em **templates YAML ou JSON**, chamados de *stacks*, facilitando o controle e a padronização dos ambientes.
+
+---
+
+### 🔹 **AWS Identity and Access Management (IAM)**
+Serviço que gerencia **usuários, grupos, permissões e funções (roles)** dentro da AWS.  
+Garante que apenas pessoas ou serviços autorizados possam acessar determinados recursos, reforçando a **segurança e a governança de acesso**.
+
+---
+
+### 🔹 **AWS Policies e Roles**
+As **Policies** são documentos em JSON que definem **permissões específicas** para usuários, grupos ou funções.  
+As **Roles** permitem delegar **acesso temporário ou inter-serviços**, sendo fundamentais para automação e boas práticas de segurança.
+
+---
+
+### 🔹 **AWS Well-Architected Framework**
+Conjunto de **boas práticas e princípios de arquitetura** na nuvem, baseado em cinco pilares:
+1. **Excelência Operacional**  
+2. **Segurança**  
+3. **Confiabilidade**  
+4. **Eficiência de Performance**  
+5. **Otimização de Custos**  
+
+O framework ajuda a avaliar e melhorar a arquitetura de soluções na AWS.
+
+---
+
+### 🔹 **AWS CAF – Cloud Adoption Framework**
+Guia estratégico que orienta **organizações na adoção da nuvem**.  
+Divide a jornada de migração em **seis perspectivas** (Negócios, Pessoas, Governança, Plataforma, Segurança e Operações), ajudando a alinhar **estratégia e execução**.
+
+---
+
+## 📦 Entregável
+O entregável deste módulo consiste em um **repositório organizado**, contendo:
+
+- 🗂️ **Anotações** e **insights** adquiridos sobre cada serviço estudado;  
+- 📘 **Documentação resumida** dos principais conceitos e práticas de cada ferramenta;  
+- 💡 Exemplos práticos de uso, templates e boas práticas aplicadas na governança AWS.  
+
+---
+
+## 🚀 Tecnologias e Serviços
+- **Amazon CloudWatch**  
+- **AWS CloudTrail**  
+- **AWS CloudFormation**  
+- **AWS Identity and Access Management (IAM)**  
+- **AWS Policies & Roles**  
+- **AWS Well-Architected Framework**  
+- **AWS Cloud Adoption Framework (CAF)**  
+
+---
+
+## 🧾 Autor
+**[Seu Nome Aqui]**  
+Repositório criado como parte do **Módulo 8 – Gerenciamento e Governança na AWS**, com foco em boas práticas de operação e automação na nuvem.
